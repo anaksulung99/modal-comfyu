@@ -24,7 +24,7 @@ Pre-configured for three video generation workflows:
 
 ```bash
 # 1. Clone this repository
-git clone <repo-url>
+git clone https://github.com/anaksulung99/modal-comfyui.git
 cd modal-comfyui
 
 # 2. Install dependencies
